@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Cybertek :: Specter Report</title>
+<style>
+  body { background:#0d1117; color:#c9d1d9; font-family:'Consolas','Courier New',monospace; margin:0; padding:24px; }
+  h1 { color:#39d353; border-bottom:2px solid #39d353; padding-bottom:8px; }
+  h2 { color:#58a6ff; margin-top:32px; }
+  .host { background:#161b22; border:1px solid #30363d; border-radius:8px; padding:16px; margin:16px 0; }
+  .ip { color:#39d353; font-size:1.3em; font-weight:bold; }
+  table { width:100%; border-collapse:collapse; margin-top:8px; }
+  th, td { border:1px solid #30363d; padding:6px 10px; text-align:left; font-size:0.9em; }
+  th { background:#21262d; color:#58a6ff; }
+  tr:hover { background:#1f2630; }
+  .vuln { color:#f85149; }
+  .badge { background:#21262d; border:1px solid #39d353; color:#39d353; padding:2px 8px; border-radius:12px; font-size:0.8em; }
+  .meta { color:#8b949e; font-size:0.85em; }
+</style></head><body>
+<h1>&gt;_ CYBERTEK :: SPECTER SCAN</h1>
+<p class="meta">Gerado em: 2026-12-05 17:53:50 | Alvo: 192.168.1.0/24 | Hosts: 2</p>
+
+<div class="host">
+  <div class="ip">192.168.1.1 <span class="badge">Linux 3.2 - 4.14 (97%)</span></div>
+  <div class="meta">MAC: A8:CE:E7:30:50:A0 (Fiberhome Telecommunication Technologies)</div>
+  <h2>Portas abertas</h2>
+  <table>
+    <tr><th>Porta</th><th>Proto</th><th>Serviço</th><th>Produto</th><th>Versão</th></tr>
+    <tr><td>22</td><td>tcp</td><td>ssh</td><td>Dropbear sshd</td><td>2025.88</td></tr>
+  </table>
+  <h2>Vulnerabilidades (NSE vuln)</h2>
+  <p class='meta'>Nenhuma vuln reportada pelo NSE.</p>
+</div>
+
+
+<div class="host">
+  <div class="ip">192.168.1.5 <span class="badge">Microsoft Windows 11 21H2 (92%)</span></div>
+  <div class="meta">MAC: 00:E0:23:45:03:DD (Telrad)</div>
+  <h2>Portas abertas</h2>
+  <table>
+    <tr><th>Porta</th><th>Proto</th><th>Serviço</th><th>Produto</th><th>Versão</th></tr>
+    <tr><td>5357</td><td>tcp</td><td>http</td><td>Microsoft HTTPAPI httpd</td><td>2.0</td></tr>
+  </table>
+  <h2>Vulnerabilidades (NSE vuln)</h2>
+  <p class='meta'>Nenhuma vuln reportada pelo NSE.</p>
+</div>
+
+</body></html>
