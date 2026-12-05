@@ -64,7 +64,7 @@ def main():
             sys.exit(0)
         
         # Pequena pausa para não fritar o servidor (rate limit)
-        time.sleep(0.1)
+        time.sleep(2)
         
     print(f"\n\n{Fore.RED}[-] Nenhuma senha da wordlist funcionou.")
 
